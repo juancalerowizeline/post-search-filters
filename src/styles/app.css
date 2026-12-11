@@ -578,8 +578,7 @@ button {
 }
 
 .fitem__label--out {
-  color: var(--content-subtle);
-  text-decoration: line-through;
+  color: var(--content-base);
 }
 
 .fitem__count {
@@ -608,6 +607,7 @@ button {
 
 .fitem__ban--on {
   background: var(--surface-neutral-xlow);
+  opacity: 1;
 }
 
 .fitem--zero .fitem__label,
@@ -717,10 +717,15 @@ button {
   justify-content: center;
 }
 
-.check--on,
-.check--mixed {
+.check--on {
   background: var(--primary);
   border-color: var(--primary);
+}
+
+/* excluded: dark box with a minus (Figma "selection excluded") */
+.check--mixed {
+  background: var(--content-base);
+  border-color: var(--content-base);
 }
 
 /* volume chart */
